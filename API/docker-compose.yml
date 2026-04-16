@@ -1,0 +1,9 @@
+services:
+  banco-api:
+    build: .
+    container_name: api
+    ports:
+      - "8000:8000"
+    environment:
+      - TOTAL_USERS=10
+    restart: unless-stopped
