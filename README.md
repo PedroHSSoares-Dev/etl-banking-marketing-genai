@@ -93,8 +93,8 @@ Projeto acadêmico do bootcamp **TOTVS - Fundamentos de Engenharia de Dados e Ma
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/pedrohssoares/<nome-do-repo>.git
-cd <nome-do-repo>
+git clone https://github.com/PedroHSSoares-Dev/etl-banking-marketing-genai.git
+cd etl-banking-marketing-genai
 ```
 
 ### 2. Configure variáveis de ambiente
